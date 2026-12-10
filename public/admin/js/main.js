@@ -146,7 +146,7 @@ function renderShell() {
     h(
       "div",
       { class: "sidebar__brand" },
-      h("span", { class: "mono mono--sm", "aria-hidden": "true" }, h("span", {}, "V")),
+      h("span", { class: "mono mono--sm", "aria-hidden": "true" }, h("span", {}, "N")),
       h("div", {}, h("strong", {}, t("brandName")), h("small", {}, isGithubMode() ? t("githubMode") : t("adminPanel")))
     ),
     h("nav", { class: "sidebar__nav", "aria-label": t("adminPanel") }, navLinks),
